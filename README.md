@@ -19,7 +19,7 @@ Credits are **not withdrawable** and are only useful for compute.
 packages/contracts  Hardhat Solidity AntSeedCreditVault + tests
 packages/api        Express TypeScript usage proxy + JSON/in-memory credit ledger
 packages/web        Vite React minimal quote/deposit/usage UI
-docs/               Architecture and API notes
+docs/               Architecture, API notes, and agent/AntSeed status
 ```
 
 ## Quick start
@@ -64,6 +64,12 @@ Core properties:
 - `POST /usage-sessions/:id/refund` — unlock all credits without charge
 - `POST /antseed/mock` — deterministic mock completion
 - `POST /antseed/call` — metered mock/proxy completion, based on `ANTSEED_MODE`
+
+## Additional docs
+
+- `docs/ARCHITECTURE.md` — system architecture and flows
+- `docs/API.md` — endpoint reference
+- `docs/AGENT_SKILLS.md` — GoodClaw skill inventory and AntSeed/AntSkill status
 
 ## Security stance
 
