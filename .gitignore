@@ -1,0 +1,13 @@
+node_modules/
+dist/
+coverage/
+.env
+.env.local
+cache/
+artifacts/
+typechain-types/
+packages/api/data/*.json
+*.log
+.DS_Store
+
+*.tsbuildinfo

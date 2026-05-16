@@ -1,0 +1,23 @@
+{
+  "name": "good-ai-compute-bridge",
+  "version": "0.1.0",
+  "private": true,
+  "description": "MVP bridge from GoodDollar G$ deposits to non-withdrawable AI compute credits backed by AntSeed treasury spend.",
+  "license": "MIT",
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "build": "npm run build --workspaces --if-present",
+    "test": "npm run test --workspaces --if-present",
+    "typecheck": "npm run typecheck --workspaces --if-present",
+    "lint": "npm run lint --workspaces --if-present"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "prettier": "^3.3.3",
+    "typescript": "^5.6.3"
+  }
+}
